@@ -8,7 +8,7 @@
 
 ```bash
 # 스킬 폴더를 프로젝트 또는 개인 스킬 경로에 복사
-git clone https://github.com/<YOUR_ACCOUNT>/gongo-fetch ~/.claude/skills/gongo-fetch
+git clone https://github.com/hunontop/gongo-fetch ~/.claude/skills/gongo-fetch
 pip install "curl_cffi>=0.15"   # 권장 (없으면 urllib 폴백)
 ```
 
